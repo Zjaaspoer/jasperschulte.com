@@ -48,6 +48,7 @@ export const experiences: Experience[] = [
     endDate: new Date(2025, 6, 31),
     highlights: [
       "Leader of the Web Platform & Mobile App Platform track (headcount ~150), accountable for the architecture, scalability, and developer experience of Booking.com's core user platforms.",
+      "Also owned UX Foundations, Booking.com's company-wide standards and tools for the UX crafts: web and app design systems, writing systems, content management, experience metrics and the digital accessibility programme.",
       'Spearheaded modernization of the website and app platforms, driving improvements in performance, accessibility, and velocity across global product teams.',
       'Led the transformation of core monolithic systems of the presentation layer, into a scalable, service-oriented architecture, enabling faster delivery, higher resilience, and long-term platform evolution.',
       'Championed engineering excellence by embedding DORA metrics into team goals, delivering measurable gains in lead time, deployment frequency, and incident recovery.',
